@@ -1,7 +1,7 @@
 import React from 'react';
-import { Github, Linkedin, Mail, Download } from 'lucide-react';
-import profileImg from '../assets/me.png';
-import resumePDF from '../assets/Varshitha_Updated_Resume.pdf';
+import { Download } from 'lucide-react';
+import avatar from '../assets/avatar.png';
+import resumePDF from '../../Varshitha_Thilak_Kumar_Resume_Latest.pdf';
 
 
 const Hero = () => {
@@ -9,7 +9,7 @@ const Hero = () => {
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-white dark:bg-slate-950 px-4 transition-colors duration-300">
       {/* Background massive text */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0 overflow-hidden">
-        <h1 
+        <h1
           className="text-[#202020] dark:text-white/80 font-black leading-none tracking-tighter whitespace-nowrap opacity-90 transition-colors duration-300"
           style={{ fontSize: 'clamp(8rem, 24vw, 35rem)', letterSpacing: '-0.05em' }}
         >
@@ -21,9 +21,9 @@ const Hero = () => {
       <div className="relative z-10 flex flex-col items-center mt-12 w-full max-w-3xl">
         <div className="w-full max-w-xl aspect-[1.36] flex items-center justify-center rounded-[2rem] overflow-hidden shadow-2xl transform hover:scale-105 hover:-rotate-2 transition-all duration-500 mb-8 border-8 border-white dark:border-slate-800 bg-slate-100 dark:bg-slate-800">
           <img
-            src={profileImg}
+            src={avatar}
             alt="Varshitha"
-            className="block max-w-full max-h-full w-auto h-auto object-contain object-center"
+            className="block w-full h-full object-cover object-center"
           />
         </div>
         
@@ -50,8 +50,8 @@ const Hero = () => {
             </a>
             <a
               href={resumePDF}
-              download="Varshitha_Updated_Resume.pdf"
-              className="flex items-center px-8 py-4 bg-transparent border-2 border-[#202020] dark:border-white text-slate-900 dark:text-white rounded-full font-bold hover:bg-[#202020] dark:hover:bg-white hover:text-white dark:hover:text-black transition-colors duration-300 focus:outline-none"
+              download="Varshitha_Thilak_Kumar_Resume_Latest.pdf"
+              className="flex min-h-[72px] items-center px-10 py-5 bg-white dark:bg-slate-950 border-2 border-[#202020] dark:border-white text-slate-900 dark:text-white rounded-full font-bold hover:bg-[#202020] dark:hover:bg-white hover:text-white dark:hover:text-black transition-colors duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-500 focus-visible:ring-offset-2"
             >
               <Download className="w-5 h-5 mr-3" /> Get Resume
             </a>
